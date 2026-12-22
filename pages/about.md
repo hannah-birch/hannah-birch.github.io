@@ -22,7 +22,7 @@ Find me on [Bluesky](https://bsky.app/profile/hbirchtree.bsky.social) and [GitHu
 
 ## How this site is made
 
-I use the static-site generator [Jekyll](https://jekyllrb.com/) to develop and deploy this site. It’s hosted on GitHub Pages. I also moved it over to BlueHost for a while, mostly to figure out how the heck DNS stuff works.
+I use the static-site generator [Jekyll](https://jekyllrb.com/) to develop and deploy this site. I hosted this on GitHub Pages for a bit and then moved it over to BlueHost, mostly to figure out how the heck DNS stuff works.
 
 My professional work is often in a CMS, so I enjoy the challenge of creating more of the infrastructure. And I get to appreciate how smart my dev/design friends are.
 
