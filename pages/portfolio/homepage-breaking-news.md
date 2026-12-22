@@ -6,7 +6,7 @@ nav-exclude: true
 ---
 
 <figure>
-  <img src="/assets/img/20121110-gov-race.jpg"/>
+  <img src="/assets/img/20121110-gov-race.jpg" alt="A group of people in a newsroom gather behind a seated colleague, all looking at the same computer screen"/>
   <figcaption>Calling the Washington governor’s race, November 2012. <credit>📸: Joni Balter</credit></figcaption>
 </figure>
 
@@ -29,7 +29,7 @@ Sports: homepage production during NFL, MLB, MLS and college sports games
   <h3>Amanda Knox convicted of murder — again</h3>
 
   <figure class="inset">
-    <img src="/assets/img/20140131-hp-knox.png"/>
+    <img src="/assets/img/20140131-hp-knox.png" alt="A screenshot of the Seattle Times homepage. A story about Microsoft’s next CEO runs across the top. Below it is a large photo of Amanda Knox with the headline “Knox convicted again of murder.”"/>
     <figcaption></figcaption>
   </figure>
 
@@ -47,7 +47,7 @@ Sports: homepage production during NFL, MLB, MLS and college sports games
   <h3>After tense weeks, finally a “yes” vote</h3>
 
   <figure class="inset">
-    <img src="/assets/img/20140104-hp-machinists.png"/>
+    <img src="/assets/img/20140104-hp-machinists.png" alt="A screenshot of the Seattle Times homepage. The top headline reads “51% of Machinists accept Boeing contract: Union concessions secure 777X for Everett,” above a photo of two people embracing while a third looks on."/>
     <figcaption></figcaption>
   </figure>
 
@@ -62,7 +62,7 @@ Sports: homepage production during NFL, MLB, MLS and college sports games
   <h3>When the photo makes the story</h3>
 
   <figure class="inset">
-    <img src="/assets/img/20130619-hp-whale.png"/>
+    <img src="/assets/img/20130619-hp-whale.png" alt="A screenshot of the Seattle Times homepage. The main photo shows a gray whale spouting near a beach where people have gathered to watch, with the headline “Wayward gray whale wanders into South Sound lagoon.”"/>
     <figcaption></figcaption>
   </figure>
 

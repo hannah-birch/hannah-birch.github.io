@@ -115,7 +115,7 @@ Being on the [Seattle Times](https://www.seattletimes.com/) digital team is what
 - Trained many people throughout the newsroom on digital tools and strategy.
 
 <figure>
-  <img src="/assets/img/20121110-gov-race.jpg"/>
+  <img src="/assets/img/20121110-gov-race.jpg" alt="A group of people in a newsroom gather behind a seated colleague, all looking at the same computer screen"/>
   <figcaption>Calling the Washington governor’s race, November 2012. 📸: Joni Balter</figcaption>
 </figure>
 

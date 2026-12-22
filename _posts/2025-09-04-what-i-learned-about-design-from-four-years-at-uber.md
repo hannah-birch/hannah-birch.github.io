@@ -10,7 +10,7 @@ category: Writing
 ---
 
 <figure>
-  <img src="/assets/img/20250904-what-i-learned-at-uber-1200x630.png"/>
+  <img src="/assets/img/20250904-what-i-learned-at-uber-1200x630.png" alt="An illustration showing an abstract webpage or app with horizontal bars representing content, with icons representing editing and systems design nearby."/>
   <figcaption>Generated in Figma Make in about 15 minutes.</figcaption>
 </figure>
 
