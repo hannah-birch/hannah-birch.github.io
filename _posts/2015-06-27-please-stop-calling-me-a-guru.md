@@ -2,7 +2,7 @@
 layout: post
 date: 2015-06-27
 title: Calling digital journalists “gurus” is a cop-out
-summary: "The last thing I want to do is give people who don’t understand my job an excuse to continue to do so, and that’s exactly what such a mystical titles does."
+summary: "The last thing I want to do is give people who don’t understand my job an excuse to continue to do so, and that’s exactly what such a mystical title does."
 category: Writing
 outlet: Self-published
 ---
@@ -22,7 +22,7 @@ But a dangerous trend has emerged among other journalists. I see it happening du
 There’s a moment of grasping for the right word — “producer” doesn’t mean much to people outside the industry — and too often, that word is “guru.”
 Every time that happens, I cringe.
 
-Calling me a “guru” is a cop out. The last thing I want to do is give people who don’t understand my job an excuse to continue to do so, and that’s exactly what such a mystical titles does. The word conjures feelings of magic ponies and rainbows without saying anything about my actual skillset.
+Calling me a “guru” is a cop out. The last thing I want to do is give people who don’t understand my job an excuse to continue to do so, and that’s exactly what such a mystical title does. The word conjures feelings of magic ponies and rainbows without saying anything about my actual skillset.
 
 “Producer” is not as immediately descriptive as “photo editor” or “art director,” but it still connotes a refined set of responsibilities.
  Production is a job.

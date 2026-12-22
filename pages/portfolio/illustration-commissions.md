@@ -86,7 +86,7 @@ nav-exclude: true
 </div>
 
 <div class="container">
-  <div class="item-a text"><h3>A hospital’s high mortality rate for heart transplants</h3><p>Illustration by <a href=" "></a></p><p>Illustration by <a href="http://pepmontserrat.com/">Pep Montserrat</a></p></div>
+  <div class="item-a text"><h3>A hospital’s high mortality rate for heart transplants</h3><p>Illustration by <a href="http://pepmontserrat.com/">Pep Montserrat</a></p></div>
   <div class="item-b"><img src="/assets/img/20180516-heart-failure-illo-cropped.png" alt="An illustration of gloved hands stitching the outline of a heart in red and blue thread, with surgical tools nearby"/></div>
 </div>
 
