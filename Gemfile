@@ -1,16 +1,11 @@
-source 'https://rubygems.org'
-gem 'github-pages', group: :jekyll_plugins
-gem "kramdown", ">= 2.3.0"
+source "https://rubygems.org"
 
-gem 'kramdown-parser-gfm'
-gem 'kramdown-syntax-coderay'
-gem 'kramdown-math-mathjaxnode'
-gem 'kramdown-math-sskatex'
-gem 'kramdown-math-katex'
-gem 'kramdown-math-ritex'
-gem 'kramdown-math-itex2mml'
+# Pins Jekyll and its plugins to the versions GitHub Pages uses in production
+gem "github-pages", group: :jekyll_plugins
 
-gem "webrick", "~> 1.7"
-
-gem 'csv'
-gem 'logger'
+# No longer bundled with Ruby 3+, but needed to run the site locally
+gem "webrick"
+gem "csv"
+gem "logger"
+gem "base64"
+gem "bigdecimal"

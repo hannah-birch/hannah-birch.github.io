@@ -9,7 +9,7 @@ category: Art direction
 
 # Living Apart, Coming Undone
 
-<img src="/assets/img/20181206-supported-housing-lead.png" alt="A screenshot of the opening art of a story, showing a man sitting surrounded by his belongings in his apartment in Flatbush, Brooklyn"/>
+<img src="/assets/img/20181206-supported-housing-lead.jpg" alt="A screenshot of the opening art of a story, showing a man sitting surrounded by his belongings in his apartment in Flatbush, Brooklyn"/>
 
 ProPublica reporter Joaquin Sapien spent many months [reporting on a program](https://features.propublica.org/supported-housing/new-york-mentally-ill-housing-group-homes/) aimed at helping people with mental illness in New York live on their own. When he filled us in on the living situations of some of the people supervised by this program, we hired [George Etheredge](https://www.instagram.com/george_etheredge/?hl=en), a freelance photographer, to document the visual side of the story.
 

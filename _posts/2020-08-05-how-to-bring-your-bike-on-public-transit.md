@@ -13,7 +13,7 @@ The most common question we get about bikes in New York City is if you can take 
 
 I started by migrating all of the content from the old page onto our new site. I researched rules and guidelines and interviewed co-workers, then rewrote the page. I also included information about non-MTA cycling resources, like the city Department of Transportation’s maps and the Citi Bike bike-share program.
 
-<img src="/assets/img/20200805-mta-bike-page-before-after-composite.png" alt="Two screenshots side-by-side, showing a web page with large photos and organized text, compared to an outdated-looking page that’s mostly text."/>
+<img src="/assets/img/20200805-mta-bike-page-before-after-composite.jpg" alt="Two screenshots side-by-side, showing a web page with large photos and organized text, compared to an outdated-looking page that’s mostly text."/>
 <figcaption>The new MTA bike page, left, compared to the old one.</figcaption>
 
 I knew I wanted photos that illustrated specific guidelines, like where to stand with your bike on a train and how to get through turnstiles. I worked with MTA photographer Marc Hermann and volunteers from the MTA’s bike-to-work group to art-direct and edit the photos we published on the page.
