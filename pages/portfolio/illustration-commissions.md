@@ -57,7 +57,7 @@ nav-exclude: true
 
 <div class="container">
   <div class="item-a text"><h3>The false promise of cap and trade</h3><p>Illustration by <a href="http://www.camcottrill.com/">Cam Cottrill</a></p></div>
-  <div class="item-b"><img src="/assets/img/20191115-cap-and-trade-illo-cropped.png" alt="An illustration of a hand in a suit sleeve dangling a gold pendulum, as if to hypnotize, over a factory with smokestacks and a ballot-box slot in its roof"/></div>
+  <div class="item-b"><img src="/assets/img/20191115-cap-and-trade-illo-cropped.png" alt="An illustration of a hand in a suit sleeve dangling a gold coin on a string over a factory roof with a money deposit slot in its roof"/></div>
 </div>
 
 <div class="container">
